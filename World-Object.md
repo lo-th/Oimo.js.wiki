@@ -1,7 +1,7 @@
 # Oimo.js World
 The world is where all the action happens... literally. You can set gravity, object scale, and much more.
 ## Construction
-`new OIMO.World(timeStep, broadphase, iterations, useStats)`  
+`new OIMO.World(timeStep, broadphase, iterations, useStats);`  
 Creates a new world with the specified parameters.
 
 <b>Parameters:</b>
