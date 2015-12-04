@@ -10,4 +10,8 @@ Here, I plan to deliver documentation on how to use the features in this physics
 - Capsule
 - Compounds
 - Chains
-- World
+- [World](https://github.com/lo-th/Oimo.js/wiki/World-Object)
+
+## Lessons
+- [Lesson 1](https://github.com/lo-th/Oimo.js/blob/gh-pages/docs/lesson_0.js)
+- [Lesson 2](https://github.com/lo-th/Oimo.js/blob/gh-pages/docs/lesson_1.js)
