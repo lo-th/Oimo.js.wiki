@@ -3,7 +3,7 @@ The box is one of the simplest shapes in Oimo.js to create and use.
 
 ## Construction
 `new OIMO.Body({type: "box", size: [1, 1, 1]});`  
-Creates a new Oimo.js box with the specified parameters. For more info, see [Body](https://github.com/xprogram/Oimo.js/wiki/World-Body).
+Creates a new Oimo.js box with the specified parameters. For more info, see [Body](https://github.com/lo-th/Oimo.js/wiki/World-Body).
 
 <b>Parameters:</b>
 - `type` is where you specify you are creating a box (with `"box"` as value);
